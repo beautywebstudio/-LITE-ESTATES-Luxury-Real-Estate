@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLITE ESTATES | Luxury Real Estate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">ÉLITE <span>ESTATES</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#properties">Properties</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+           <a href="#about" class="nav-button">Discover More ↗</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">EXCLUSIVE REAL ESTATE COLLECTION</p>
+                <h1>Find Your Place<br>Beyond <em>Ordinary.</em></h1>
+                <p class="hero-description">
+                    Discover exceptional properties designed for
+                    those who appreciate the extraordinary.
+                </p>
+                <a href="#properties" class="hero-button">
+                    Explore Properties <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>01 — 03</span>
+                <span>EXCEPTIONAL LIVING, REDEFINED</span>
+                <span>SCROLL TO EXPLORE ↓</span>
+            </div>
+        </section>
+
+        
+<section class="properties" id="properties">
+
+    <div class="section-heading">
+        <p class="eyebrow">OUR EXCLUSIVE COLLECTION</p>
+        <h2>Exceptional <em>Properties</em></h2>
+        <p>Discover residences where architecture meets art.</p>
+    </div>
+
+    <div class="property-grid">
+
+        <article class="property-card">
+            <div class="property-image">
+                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=85" alt="Luxury modern villa">
+                <span class="property-tag">EXCLUSIVE</span>
+                <span class="property-arrow">↗</span>
+            </div>
+            <div class="property-info">
+                <div>
+                    <h3>The Modern Residence</h3>
+                    <p>Dubai, United Arab Emirates</p>
+                    <div class="property-details">
+    <span>420 m²</span>
+    <span>4 Beds</span>
+    <span>3 Baths</span>
+</div>
+                </div>
+                <span class="property-price">€2,450,000</span>
+            </div>
+        </article>
+
+        <article class="property-card">
+            <div class="property-image">
+                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Luxury contemporary residence">
+                <span class="property-tag">NEW LISTING</span>
+                <span class="property-arrow">↗</span>
+            </div>
+            <div class="property-info">
+                <div>
+                    <h3>Villa Serenity</h3>
+                    <p>Marbella, Spain</p>
+                    <div class="property-details">
+    <span>350 m²</span>
+    <span>3 Beds</span>
+    <span>3 Baths</span>
+</div>
+                </div>
+                <span class="property-price">€1,890,000</span>
+            </div>
+        </article>
+
+        <article class="property-card">
+            <div class="property-image">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Luxury architectural home">
+                <span class="property-tag">SIGNATURE</span>
+                <span class="property-arrow">↗</span>
+            </div>
+            <div class="property-info">
+                <div>
+                    <h3>The Grand Estate</h3>
+                    <p>London, United Kingdom</p>
+                    <div class="property-details">
+    <span>560 m²</span>
+    <span>5 Beds</span>
+    <span>4 Baths</span>
+</div>
+                </div>
+                <span class="property-price">€3,200,000</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+       <section class="about" id="about">
+    <p class="eyebrow">ABOUT ÉLITE ESTATES</p>
+    <h2>Where Luxury Meets <em>Excellence.</em></h2>
+
+    <div class="about-content">
+        <div class="about-block">
+            <h3>Who We Are</h3>
+            <p>
+                ÉLITE ESTATES is a luxury real estate agency dedicated
+                to connecting discerning clients with exceptional
+                properties in some of the world's most desirable locations.
+            </p>
+        </div>
+
+        <div class="about-block">
+            <h3>Our Philosophy</h3>
+            <p>
+                We believe that finding a property is more than a transaction.
+                It is about discovering a lifestyle. We focus on quality,
+                elegance and personalized service.
+            </p>
+        </div>
+
+        <div class="about-block">
+            <h3>Our Mission</h3>
+            <p>
+                Our mission is to redefine the luxury real estate experience
+                through trust, professionalism and an uncompromising
+                commitment to excellence.
+            </p>
+        </div>
+    </div>
+</section>
+
+        
+        <section class="contact" id="contact">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's Find Your <em>Dream Home.</em></h2>
+        </section>
+
+        <!-- PROPERTY DETAILS MODAL -->
+        <div class="property-modal" id="propertyModal">
+            <div class="modal-content">
+                <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+
+               <div class="modal-image">
+    <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button">‹</button>
+
+    <img id="modalImage" src="" alt="Property image">
+
+    <button class="gallery-arrow gallery-next" id="galleryNext" type="button">›</button>
+
+    <div class="gallery-counter" id="galleryCounter">01 / 04</div>
+</div>
+                <div class="modal-info">
+                    <p class="eyebrow" id="modalTag">EXCLUSIVE PROPERTY</p>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalLocation"></p>
+                    <div class="modal-details" id="modalDetails"></div>
+                    <h3 id="modalPrice"></h3>
+                    <p id="modalDescription"></p>
+                    <a href="#contact" class="modal-button" id="modalContact">
+                        REQUEST A PRIVATE VIEWING ↗
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+```
+
+
+
+
+<!-- PROPERTY DETAILS MODAL -->
+<div class="property-modal" id="propertyModal">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+
+       <div class="modal-image">
+    <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button">‹</button>
+
+    <img id="modalImage" src="" alt="Property image">
+
+    <button class="gallery-arrow gallery-next" id="galleryNext" type="button">›</button>
+
+    <div class="gallery-counter" id="galleryCounter">01 / 04</div>
+</div>
+
+        <div class="modal-info">
+            <p class="eyebrow" id="modalTag">EXCLUSIVE PROPERTY</p>
+            <h2 id="modalTitle"></h2>
+            <p id="modalLocation"></p>
+            <div class="modal-details" id="modalDetails"></div>
+            <h3 id="modalPrice"></h3>
+            <p id="modalDescription"></p>
+            <a href="#contact" class="modal-button" id="modalContact">
+                REQUEST A PRIVATE VIEWING ↗
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- PRIVATE VIEWING FORM -->
+<div class="viewing-modal" id="viewingModal">
+    <div class="viewing-content">
+
+        <button class="viewing-close" id="viewingClose" type="button">&times;</button>
+
+        <p class="eyebrow">ÉLITE ESTATES</p>
+        <h2>Request a <em>Private Viewing.</em></h2>
+        <p class="viewing-intro">Arrange a personal visit to your selected property.</p>
+
+        <form id="viewingForm">
+
+            <label for="viewingName">FULL NAME</label>
+            <input type="text" id="viewingName" placeholder="Your full name" required>
+
+            <label for="viewingEmail">EMAIL ADDRESS</label>
+            <input type="email" id="viewingEmail" placeholder="Your email address" required>
+
+            <label for="viewingPhone">PHONE NUMBER</label>
+            <input type="tel" id="viewingPhone" placeholder="Your phone number" required>
+
+            <label for="viewingDate">PREFERRED DATE</label>
+            <input type="date" id="viewingDate" required>
+
+            <label for="viewingTime">PREFERRED TIME</label>
+            <select id="viewingTime" required>
+                <option value="">Select a time</option>
+                <option>09:00 – 12:00</option>
+                <option>12:00 – 15:00</option>
+                <option>15:00 – 18:00</option>
+            </select>
+
+            <label for="viewingMessage">MESSAGE (OPTIONAL)</label>
+            <textarea id="viewingMessage" placeholder="Tell us anything we should know"></textarea>
+
+            <input type="hidden" id="viewingProperty">
+
+            <button type="submit" class="viewing-submit">
+                SEND VIEWING REQUEST ↗
+            </button>
+
+        </form>
+    </div>
+</div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ÉLITE ESTATES. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <footer class="site-footer">
+    <a href="#" class="footer-logo">ÉLITE <span>ESTATES</span></a>
+
+    <p>Exceptional Properties. Extraordinary Living.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <small>© 2026 ÉLITE ESTATES. All Rights Reserved.</small>
+</footer>
+</body>
+</html>
